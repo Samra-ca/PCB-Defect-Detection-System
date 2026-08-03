@@ -90,9 +90,6 @@ export default function Sidebar({ active, open = false, onClose }) {
             <p className="font-bold text-sm text-on-surface truncate">
               Samra Fatima
             </p>
-            <p className="text-[10px] font-label-caps tracking-wider text-primary uppercase opacity-80">
-              Night Shift • Station 03
-            </p>
           </div>
         </div>
       </div>
