@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+tensorflow
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+sqlalchemy
+psycopg2-binary
+alembic
+python-dotenv
+
+# Optional: only needed to auto-download the dataset (scripts/download_dataset.py)
+# kagglehub

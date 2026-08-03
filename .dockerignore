@@ -1,0 +1,24 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.env
+.env.example
+
+# Dataset is only needed for training, not for the running app
+data/
+backend/data/
+
+# Leftover pre-restructure ml/ (superseded by backend/ml/)
+ml/
+
+# Reproducible artifacts (model checkpoint is kept, metadata is not)
+backend/ml/plots/
+backend/ml/saved_models/*_meta.json
+backend/ml/saved_models/metrics.json
+backend/ml/saved_models/confusion_matrix.png
+
+# Node / React (built inside the Docker image)
+frontend/node_modules/
+frontend/dist/
