@@ -137,7 +137,7 @@ export default function Detect() {
             </button>
             <div className="hidden md:flex items-center gap-3 pl-6 border-l border-outline-variant">
               <div className="text-right">
-                <p className="text-sm font-bold">QA Technician 04</p>
+                <p className="text-sm font-bold">Samra Fatima</p>
                 <p className="text-[10px] text-on-surface-variant uppercase tracking-widest">
                   Shift A - Floor 2
                 </p>
