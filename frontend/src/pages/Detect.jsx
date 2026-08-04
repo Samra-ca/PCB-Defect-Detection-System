@@ -138,9 +138,6 @@ export default function Detect() {
             <div className="hidden md:flex items-center gap-3 pl-6 border-l border-outline-variant">
               <div className="text-right">
                 <p className="text-sm font-bold">Samra Fatima</p>
-                <p className="text-[10px] text-on-surface-variant uppercase tracking-widest">
-                  Shift A - Floor 2
-                </p>
               </div>
               <div className="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center border border-primary/20 overflow-hidden">
                 <span className="material-symbols-outlined text-primary">person</span>
