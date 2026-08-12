@@ -1,14 +1,3 @@
----
-title: PCB Defect Detection
-emoji: 🔬
-colorFrom: blue
-colorTo: cyan
-sdk: docker
-app_port: 8000
-pinned: false
----
-
-# PCB Defect Detection
 
 ![PCB Defect Detection](pcb.png)
 
