@@ -10,6 +10,8 @@ pinned: false
 
 # PCB Defect Detection
 
+![PCB Defect Detection](pcb.png)
+
 An end-to-end PCB defect inspection system. Upload (or capture) a PCB image and the app
 aligns the board, classifies defects with a trained CNN, explains the decision
 with a Grad-CAM heatmap, applies repair-vs-scrap business logic, stores every inspection in
